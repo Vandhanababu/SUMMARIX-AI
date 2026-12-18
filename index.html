@@ -1,0 +1,227 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SUMMARIX AI - Transform lengthy content into clear, intelligent insights.">
+  <title>SUMMARIX AI | Intelligent Summarizer</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="navbar">
+  <a href="#" class="logo">SUMMARIX<span> AI.</span></a>
+
+  <nav>
+    <a href="#dashboard">Dashboard</a>
+    <a href="#summarizer">Summarizer</a>
+    <a href="#features">Features</a>
+  </nav>
+
+  <button class="nav-btn" onclick="showAbout()">About Project</button>
+</header>
+
+<main>
+
+<section class="hero" id="dashboard">
+  <div class="hero-content">
+    <span class="tag">✦ INTELLIGENT AI WORKSPACE</span>
+
+    <h1>Transform Information.<br>
+      <span>Unlock Intelligence.</span>
+    </h1>
+
+    <p>
+      Transform lengthy content into clear, intelligent insights.
+      Summarize, understand and learn faster with SUMMARIX AI.
+    </p>
+
+    <a href="#summarizer" class="primary-btn">
+      Start Summarizing →
+    </a>
+
+    <div class="hero-stats">
+      <div><strong>01</strong><small>Smart Summaries</small></div>
+      <div><strong>02</strong><small>Document Analysis</small></div>
+      <div><strong>03</strong><small>AI Learning Tools</small></div>
+    </div>
+  </div>
+
+  <div class="hero-card">
+    <div class="card-top">
+      <span>✦ AI INSIGHTS</span>
+      <span class="online">● ONLINE</span>
+    </div>
+    <div class="brain-icon">✧</div>
+    <h3>Think Smarter.</h3>
+    <p>Less reading. More understanding.</p>
+    <div class="mini-progress"><span></span></div>
+    <small>Intelligent content processing</small>
+  </div>
+</section>
+
+<section class="section" id="summarizer">
+  <div class="section-heading">
+    <span class="tag">YOUR AI WORKSPACE</span>
+    <h2>Smart Text Summarizer</h2>
+    <p>Enter your content and choose how you want to understand it.</p>
+  </div>
+
+  <div class="workspace">
+
+    <div class="input-panel">
+      <div class="panel-heading">
+        <h3>Input Content</h3>
+        <span class="status">● Ready</span>
+      </div>
+
+      <div class="tabs">
+        <button class="tab active" data-mode="text">Text</button>
+        <button class="tab" data-mode="pdf">PDF</button>
+        <button class="tab" data-mode="url">URL</button>
+      </div>
+
+      <div id="textInput">
+        <textarea id="sourceText"
+          placeholder="Paste your article, notes, research paper or any lengthy content here..."></textarea>
+      </div>
+
+      <div id="pdfInput" class="hidden">
+        <label class="upload-box">
+          <span>↑</span>
+          <strong>Upload your PDF</strong>
+          <small>Choose a PDF document</small>
+          <input type="file" id="pdfFile" accept=".pdf">
+        </label>
+        <p id="pdfName"></p>
+      </div>
+
+      <div id="urlInput" class="hidden">
+        <input type="url" id="sourceUrl" placeholder="Enter article URL...">
+        <p class="hint">URL extraction requires backend integration.</p>
+      </div>
+
+      <div class="input-footer">
+        <span id="wordCount">0 words</span>
+        <button class="clear-btn" id="clearBtn">Clear text</button>
+      </div>
+    </div>
+
+    <div class="settings-panel">
+      <h3>Summary Settings</h3>
+
+      <label>Summary Style</label>
+      <select id="summaryStyle">
+        <option value="smart">Smart Summary</option>
+        <option value="short">TL;DR - Short</option>
+        <option value="detailed">Detailed Summary</option>
+        <option value="bullet">Bullet Points</option>
+      </select>
+
+      <label>Summary Length</label>
+      <select id="summaryLength">
+        <option value="short">Short</option>
+        <option value="medium" selected>Medium</option>
+        <option value="long">Long</option>
+      </select>
+
+      <label>Language</label>
+      <select id="language">
+        <option value="English">English</option>
+        <option value="Tamil">Tamil</option>
+        <option value="Hindi">Hindi</option>
+      </select>
+
+      <button class="generate-btn" id="generateBtn">
+        ✦ Generate Summary
+      </button>
+      <p class="hint">AI backend connection will be added in the next phase.</p>
+    </div>
+
+  </div>
+
+  <div class="result-panel" id="resultPanel">
+    <div class="result-heading">
+      <div>
+        <span class="tag">AI OUTPUT</span>
+        <h3>Your Summary</h3>
+      </div>
+      <span class="status">● Result</span>
+    </div>
+
+    <div id="summaryResult">
+      <div class="empty-state">
+        <div>✧</div>
+        <h3>Your insights will appear here</h3>
+        <p>Enter content and generate a summary to get started.</p>
+      </div>
+    </div>
+
+    <div class="result-actions hidden" id="resultActions">
+      <button id="copyBtn">Copy Summary</button>
+      <button id="downloadBtn">Download</button>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="features">
+  <div class="section-heading">
+    <span class="tag">POWERFUL CAPABILITIES</span>
+    <h2>Everything You Need to Learn Faster</h2>
+    <p>One intelligent workspace for your information.</p>
+  </div>
+
+  <div class="feature-grid">
+    <article class="feature-card">
+      <div>✦</div>
+      <h3>Smart Summarization</h3>
+      <p>Convert lengthy content into meaningful summaries.</p>
+    </article>
+
+    <article class="feature-card">
+      <div>▤</div>
+      <h3>PDF Analysis</h3>
+      <p>Upload documents and extract important information.</p>
+    </article>
+
+    <article class="feature-card">
+      <div>◎</div>
+      <h3>URL Summarizer</h3>
+      <p>Understand lengthy online articles quickly.</p>
+    </article>
+
+    <article class="feature-card">
+      <div>✧</div>
+      <h3>AI Chat</h3>
+      <p>Ask questions and understand your documents.</p>
+    </article>
+
+    <article class="feature-card">
+      <div>◇</div>
+      <h3>Quiz Generator</h3>
+      <p>Test your knowledge with generated questions.</p>
+    </article>
+
+    <article class="feature-card">
+      <div>⌘</div>
+      <h3>Key Point Extraction</h3>
+      <p>Identify important ideas, keywords and concepts.</p>
+    </article>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <a href="#" class="logo">SUMMARIX<span> AI.</span></a>
+  <p>Transform lengthy content into clear, intelligent insights.</p>
+  <small>© 2026 SUMMARIX AI. All rights reserved.</small>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
